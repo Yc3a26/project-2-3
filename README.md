@@ -1,4 +1,4 @@
-Video link: https://youtube.com/shorts/D6zt7h29wvw?is=S-PNBX92irKvwbDm
+Video link: [https://youtube.com/shorts/D6zt7h29wvw?is=S-PNBX92irKvwbDm](https://youtube.com/shorts/6UVnECvq1Tw?is=c_3kCjyIIONU9_yu)
 
 Project Summary：
 I made an interactive installation inspired by the magic mirror in Snow White. Visitors say their name and ask, “What do I need today?” I used Whisper to turn speech into text and Python to send each name to TouchDesigner. A projector shows a matching outfit on the visitor’s body. When visitors come closer, three lights inside an apple turn on. They also discover that a friend or family member wrote the message behind their outfit. I used an Arduino and an ultrasonic sensor to control the lights. Next, I want the projected sleeves to move when visitors wave.
