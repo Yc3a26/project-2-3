@@ -1,3 +1,4 @@
+Video link: https://youtube.com/shorts/D6zt7h29wvw?is=S-PNBX92irKvwbDm
 What I Did
 I made an interactive installation called Mirror, Mirror, Be Kind. In Snow White, the Queen asks her magic mirror, “Who is the fairest of them all?” I wanted to ask the mirror a different question: “What do I need today?”
 I made the opening animation in TouchDesigner and set up an eye on the screen to follow visitors as they move. I connected voice control to the animation so the mirror could respond when visitors said their names.
